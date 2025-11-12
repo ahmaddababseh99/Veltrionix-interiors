@@ -1,0 +1,655 @@
+/*
+Theme Name: Veltrionix Interiors
+Theme URI: https://veltrionix.local
+Author: Ahmad Dababseh
+Description: Custom WordPress theme for Veltrionix Interiors studio.
+Version: 1.0
+Text Domain: veltrionix
+*/
+
+
+/*All Project Layout*/
+
+.projects-archive.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: 'Arial', sans-serif;
+  color: #2A394F;
+}
+
+/*Title Page*/
+.archive-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #2A394F;
+}
+
+/* Grid المشاريع */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card Project */
+.project-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.project-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Undisplay image */
+.placeholder-image {
+  width: 100%;
+  height: 200px;
+  background-color: #2A394F;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.project-info {
+  padding: 20px;
+}
+
+.project-info h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #2A394F;
+}
+
+.project-info h2 a {
+  text-decoration: none;
+  color: #2A394F;
+  transition: color 0.3s;
+}
+
+.project-info h2 a:hover {
+  color: #4A90E2; 
+}
+
+.project-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #555555;
+}
+
+.project-categories {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #888888;
+}
+
+/* Pagination */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.nav-links a,
+.nav-links span {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 0 5px;
+  background-color: #2A394F;
+  color: #ffffff;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #4A90E2;
+}
+
+.no-projects {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 40px;
+  color: #555555;
+}
+
+/* Mobile sepons*/
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/*sigle-project layout*/
+
+/* ===== Single Project Page ===== */
+.single-project.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 15px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.single-project .breadcrumbs {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.single-project .breadcrumbs a {
+    color: #0073aa;
+    text-decoration: none;
+}
+
+.single-project .breadcrumbs span {
+    color: #555;
+}
+
+.project-detail {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+.project-detail h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.project-meta {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.project-meta strong {
+    color: #333;
+}
+
+.project-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.project-categories {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.project-categories strong {
+    color: #333;
+}
+
+.project-images img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* ===== Related Projects ===== */
+.related-projects {
+    margin-top: 50px;
+}
+
+.related-projects h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.related-projects .projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.related-projects .project-card {
+    flex: 1 1 calc(33.333% - 20px);
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.related-projects .project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.related-projects .project-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.related-projects .project-card h4 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.related-projects .project-card h4 a {
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.related-projects .project-card h4 a:hover {
+    color: #005177;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+    .related-projects .project-card {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .related-projects .project-card {
+        flex: 1 1 100%;
+    }
+
+    .single-project.container {
+        padding: 0 10px;
+    }
+}
+
+/* End*/
+
+/* ======= Navigation Styling ======= */
+.main-navigation {
+    background: #6D2024;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.nav-menu li a:hover {
+    background: #fff;
+    color: #222;
+    border-radius: 4px;
+}
+
+/* Mobile */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2em;
+    color: #fff;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .nav-menu {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: #222;
+        flex-direction: column;
+        width: 200px;
+        display: none;
+        padding: 10px;
+    }
+    .nav-menu.active {
+        display: flex;
+    }
+    .mobile-menu-toggle {
+        display: block;
+    }
+}
+/* end*/
+/* Why Chooes US section*/
+.services-section {
+    padding: 60px 20px;
+    background-color: #6D2024;
+    text-align: center;
+}
+
+.services-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #0006d0; /*Title color */
+}
+
+.service-card p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .services-section h2 {
+        font-size: 2rem;
+    }
+}
+/*End*/
+
+/*Our Team Section*/
+.our-team {
+    padding: 60px 20px;
+    background: #2A394F;
+    text-align: center;
+}
+
+.our-team h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    display: inline-block;
+    position: relative;
+}
+
+.our-team h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #fffafb;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.team-member {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 0 1 30%; 
+}
+
+.team-member:nth-child(n+4) {
+    flex: 0 1 22%; 
+}
+
+.team-member h3 {
+    margin-bottom: 5px;
+    font-size: 1.2em;
+}
+
+.team-member p {
+    margin: 0;
+    font-size: 1em;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .team-member {
+        flex: 0 1 45%;
+    }
+    .team-member:nth-child(n+4) {
+        flex: 0 1 45%;
+    }
+}
+
+@media (max-width: 768px) {
+    .team-member {
+        flex: 0 1 100%;
+    }
+}
+/*End*/
+
+/* Our Services*/
+
+.services-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.service-item {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-10px); /*When I hover it card go to up */
+}
+
+.service-icon {
+    font-size: 3em;
+    margin-bottom: 15px;
+    display: inline-block;
+    transition: transform 0.6s ease;
+}
+
+.service-item:hover .service-icon {
+    transform: rotate(360deg); /* 360 rotate*/
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .services-wrapper {
+        grid-template-columns: 1fr; /* One colum*/
+    }
+}
+
+/*End*/
+
+/*Call to action (CTA)*/
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.contact h2 {
+    margin-bottom: 50px;
+}
+
+/* Cards Wrapper */
+.contact-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+.contact-card {
+    background: #fff;
+    padding: 30px 20px;
+    flex: 1 1 30%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-card .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.contact-card p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Social Icons in Card */
+.social-icons {
+    display: flex;
+    justify-content: center; 
+    gap: 20px; 
+    margin-top: 50px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #333; 
+    font-size: 24px; /* icon size*/
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #007bff; 
+    transform: scale(1.2); 
+}
+/*End*/
+
+/*Layout Footer*/
+
+.footer {
+  background-color: #2A394F;
+  color: #ffffff;
+  padding: 60px 20px 20px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand,
+.footer-links,
+.footer-social {
+  flex: 1 1 220px;
+}
+
+.footer h2, .footer h3 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.footer p, .footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  color: #dddddd;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+/* End*/

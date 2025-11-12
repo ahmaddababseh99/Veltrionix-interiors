@@ -1,0 +1,108 @@
+/* ===== Contact Page Styles ===== */
+
+.contact-page {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.contact-page p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Success/Error Messages */
+.contact-page p.message {
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Form Styles */
+.contact-page form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-page form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.contact-page form input,
+.contact-page form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.contact-page form input:focus,
+.contact-page form textarea:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 5px rgba(0,115,170,0.2);
+    outline: none;
+}
+
+.contact-page form button {
+    padding: 12px 20px;
+    background-color: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.contact-page form button:hover {
+    background-color: #005f87;
+}
+
+/* Google Map Placeholder */
+#google-map {
+    margin-top: 20px;
+    height: 300px;
+    width: 100%;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+/* Company Info */
+.contact-page .company-info {
+    margin-top: 25px;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-page {
+        margin: 20px;
+        padding: 15px;
+    }
+    
+    #google-map {
+        height: 200px;
+        font-size: 16px;
+    }
+}
